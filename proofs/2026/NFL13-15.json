@@ -1,0 +1,20 @@
+{
+ "ticket": "NFL13-15",
+ "league": "NFL",
+ "game": "Houston @ Pittsburgh",
+ "kickoff": "2026-12-06T20:20-05:00",
+ "canonical": "{\"line\":16.5,\"odds\":-110,\"posted_at\":\"2026-12-06T14:36:42+00:00\",\"selection\":\"Jaylen Warren Under 16.5 rush attempts\",\"ticket\":\"NFL13-15\",\"units\":1.0}",
+ "sha256": "021662ead09b8163e864fca33a7f13c04e8dd2b750d812dcc7248db2cdb5b9e1",
+ "hash": "sha256 of the UTF-8 canonical string",
+ "fields": [
+  "ticket",
+  "selection",
+  "line",
+  "odds",
+  "units",
+  "posted_at"
+ ],
+ "x_post_id": null,
+ "x_post_url": null,
+ "verify": "printf '%s' \"<canonical>\" | sha256sum ; compare to sha256 ; the commit time is GitHub's server time"
+}
